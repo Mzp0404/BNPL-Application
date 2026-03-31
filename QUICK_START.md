@@ -60,7 +60,7 @@ npm run dev
 ### "package.json not found" Error
 You're in the wrong directory! Make sure you're in the project root:
 ```bash
-cd C:\Users\moses\CascadeProjects\windsurf-project-3
+cd C:\Users\moses\
 ```
 
 ### Port Already in Use
