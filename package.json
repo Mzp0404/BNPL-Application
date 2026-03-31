@@ -1,0 +1,47 @@
+{
+  "name": "bnpl-pro",
+  "version": "1.0.0",
+  "description": "Buy Now Pay Later Application - Production-grade BNPL platform with React, Redux, Node.js, and MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "build": "npm run build:frontend && npm run build:backend",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "setup": "npm run install:all && echo 'Setup complete! Run \"npm run dev\" to start development servers.'"
+  },
+  "keywords": [
+    "bnpl",
+    "buy-now-pay-later",
+    "fintech",
+    "react",
+    "redux",
+    "nodejs",
+    "mongodb",
+    "typescript",
+    "razorpay"
+  ],
+  "author": "BNPL Pro Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/bnpl-pro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/bnpl-pro/issues"
+  },
+  "homepage": "https://github.com/your-username/bnpl-pro#readme"
+}

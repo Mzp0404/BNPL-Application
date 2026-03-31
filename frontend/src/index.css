@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  body {
+    @apply bg-fintech-dark text-fintech-text antialiased;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5;
+  }
+  
+  .btn-secondary {
+    @apply bg-fintech-card hover:bg-fintech-border text-fintech-text font-semibold py-3 px-6 rounded-lg border border-fintech-border transition-all duration-200;
+  }
+  
+  .card {
+    @apply bg-fintech-card rounded-xl border border-fintech-border shadow-lg p-6 transition-all duration-200 hover:shadow-xl;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-fintech-dark border border-fintech-border rounded-lg text-fintech-text placeholder-fintech-muted focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200;
+  }
+  
+  .status-badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold;
+  }
+  
+  .status-pending {
+    @apply status-badge bg-yellow-900 text-yellow-200;
+  }
+  
+  .status-approved {
+    @apply status-badge bg-green-900 text-green-200;
+  }
+  
+  .status-active {
+    @apply status-badge bg-blue-900 text-blue-200;
+  }
+  
+  .status-completed {
+    @apply status-badge bg-gray-700 text-gray-300;
+  }
+  
+  .status-overdue {
+    @apply status-badge bg-red-900 text-red-200;
+  }
+  
+  .navbar-link {
+    @apply text-fintech-muted hover:text-fintech-text px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200;
+  }
+  
+  .navbar-link-active {
+    @apply navbar-link bg-fintech-card text-fintech-text;
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-400 to-primary-600 bg-clip-text text-transparent;
+  }
+  
+  .glass-effect {
+    @apply backdrop-blur-md bg-fintech-card/80 border border-fintech-border/50;
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+.animate-pulse-slow {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
